@@ -21,7 +21,7 @@
     "@gavel/shared": "0.1.0",
     "@gavel/voice": "0.0.0",
     "pg": "8.23.1",
-    "ws": "8.22.1",
+    "ws": "8.23.0",
     "zod": "3.25.76"
   },
   "devDependencies": {
