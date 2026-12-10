@@ -10,7 +10,7 @@
     "compose": "node compose.mjs"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.542",
+    "@remotion/cli": "4.0.549",
     "@remotion/fonts": "4.0.542",
     "react": "19.2.0",
     "react-dom": "19.2.0",
